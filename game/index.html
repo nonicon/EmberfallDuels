@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Duels — a card duel of the Four Courts</title>
+<meta name="description" content="Emberfall Duels: an original lantern-lit card game. Chain suits for Resonance, read the Ashen Courtier's intent, and burn its 24 life to ash.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='34' fill='%23f5c65b'/%3E%3Ccircle cx='50' cy='50' r='18' fill='%23ffe9a8'/%3E%3C/svg%3E">
+</head>
+<body>
+<div id="viewport">
+  <div id="stage">
+    <div id="table">
+      <div id="felt">
+        <div class="row enemy-row">
+          <div id="enemy-hero"></div>
+          <div id="enemy-hand"></div>
+        </div>
+        <div class="board-row" id="enemy-board"></div>
+        <div id="center-bar">
+          <div class="center-line"></div>
+          <div>
+            <div id="turn-label">Emberfall Duels</div>
+            <div id="hint-label"></div>
+          </div>
+          <button id="end-turn" data-action="end-turn" disabled>End turn ⏎</button>
+          <div class="center-line"></div>
+        </div>
+        <div class="board-row" id="player-board"></div>
+        <div class="row player-row">
+          <div id="player-hero"></div>
+          <div id="player-hand"></div>
+        </div>
+      </div>
+      <div id="rail">
+        <div id="intent-slot"></div>
+        <div id="resonance-slot"></div>
+        <div id="log-slot"></div>
+        <div class="rail-btns">
+          <button class="small-btn" data-action="help">? How to play</button>
+          <button class="small-btn" data-action="mute" id="mute-btn">♪ Sound on</button>
+          <button class="small-btn" data-action="concede">⚑ Concede</button>
+        </div>
+      </div>
+    </div>
+    <div id="overlay"></div>
+    <div id="banner-slot"></div>
+  </div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
